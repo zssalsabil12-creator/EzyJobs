@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:32:03.657Z",
+  "generatedAt": "2026-12-26T10:59:07.959Z",
   "methodology": {
     "description": "EzyJobs combines Google autocomplete ranking across multiple query prefixes, Google Trends Trending Now signals where a relevant trend exists, and live EzyJobs job supply. The demand score is directional and is not an official monthly search-volume number.",
     "searchSource": "Google Autocomplete",
@@ -33,7 +33,89 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote jobs yakima",
+      "normalized": "remote jobs yakima",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "remote jobs",
+        "remote jobs no experience",
+        "remote jobs entry level",
+        "remote customer service jobs",
+        "remote data entry jobs",
+        "remote software engineer jobs",
+        "remote data analyst jobs",
+        "remote marketing jobs"
+      ],
+      "searchScore": 76,
+      "suggestionCount": 20,
+      "sourceQueryCount": 2,
+      "jobMatches": 0,
+      "trendScore": 0,
+      "demandScore": 62,
+      "demandSignals": [
+        "google_autocomplete_ranked"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote jobs washington state",
+      "normalized": "remote jobs washington state",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "remote jobs",
+        "remote jobs no experience",
+        "remote jobs entry level",
+        "remote customer service jobs",
+        "remote data entry jobs",
+        "remote software engineer jobs",
+        "remote data analyst jobs",
+        "remote marketing jobs"
+      ],
+      "searchScore": 69,
+      "suggestionCount": 16,
+      "sourceQueryCount": 2,
+      "jobMatches": 22,
+      "trendScore": 0,
+      "demandScore": 61,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote jobs portland",
+      "normalized": "remote jobs portland",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "remote jobs",
+        "remote jobs no experience",
+        "remote jobs entry level",
+        "remote customer service jobs",
+        "remote data entry jobs",
+        "remote software engineer jobs",
+        "remote data analyst jobs",
+        "remote marketing jobs"
+      ],
+      "searchScore": 67,
+      "suggestionCount": 20,
+      "sourceQueryCount": 2,
+      "jobMatches": 0,
+      "trendScore": 0,
+      "demandScore": 57,
+      "demandSignals": [
+        "google_autocomplete_ranked"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs near me",
@@ -51,100 +133,17 @@
         "remote data analyst jobs",
         "remote marketing jobs"
       ],
-      "searchScore": 62,
+      "searchScore": 36,
       "suggestionCount": 18,
       "sourceQueryCount": 2,
       "jobMatches": 300,
       "trendScore": 0,
-      "demandScore": 69,
+      "demandScore": 55,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote jobs arizona",
-      "normalized": "remote jobs arizona",
-      "locale": "en",
-      "geo": "US",
-      "intent": "jobs",
-      "suggestions": [
-        "remote jobs",
-        "remote jobs no experience",
-        "remote jobs entry level",
-        "remote customer service jobs",
-        "remote data entry jobs",
-        "remote software engineer jobs",
-        "remote data analyst jobs",
-        "remote marketing jobs"
-      ],
-      "searchScore": 80,
-      "suggestionCount": 20,
-      "sourceQueryCount": 2,
-      "jobMatches": 0,
-      "trendScore": 0,
-      "demandScore": 64,
-      "demandSignals": [
-        "google_autocomplete_ranked"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote jobs phoenix",
-      "normalized": "remote jobs phoenix",
-      "locale": "en",
-      "geo": "US",
-      "intent": "jobs",
-      "suggestions": [
-        "remote jobs",
-        "remote jobs no experience",
-        "remote jobs entry level",
-        "remote customer service jobs",
-        "remote data entry jobs",
-        "remote software engineer jobs",
-        "remote data analyst jobs",
-        "remote marketing jobs"
-      ],
-      "searchScore": 75,
-      "suggestionCount": 20,
-      "sourceQueryCount": 2,
-      "jobMatches": 1,
-      "trendScore": 0,
-      "demandScore": 61,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote customer service jobs",
-      "normalized": "remote customer service jobs",
-      "locale": "en",
-      "geo": "US",
-      "intent": "support",
-      "suggestions": [
-        "remote jobs",
-        "remote jobs no experience",
-        "remote jobs entry level",
-        "remote customer service jobs",
-        "remote data entry jobs",
-        "remote software engineer jobs",
-        "remote data analyst jobs",
-        "remote marketing jobs"
-      ],
-      "searchScore": 38,
-      "suggestionCount": 14,
-      "sourceQueryCount": 4,
-      "jobMatches": 258,
-      "trendScore": 0,
-      "demandScore": 56,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs no experience",
@@ -162,66 +161,17 @@
         "remote jobs uk",
         "remote jobs france"
       ],
-      "searchScore": 29,
+      "searchScore": 27,
       "suggestionCount": 10,
       "sourceQueryCount": 3,
       "jobMatches": 300,
       "trendScore": 0,
-      "demandScore": 51,
+      "demandScore": 50,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "work from home jobs",
-      "normalized": "work from home jobs",
-      "locale": "en",
-      "geo": "US",
-      "intent": "jobs",
-      "suggestions": [
-        "work from home jobs"
-      ],
-      "searchScore": 18,
-      "suggestionCount": 4,
-      "sourceQueryCount": 4,
-      "jobMatches": 300,
-      "trendScore": 0,
-      "demandScore": 45,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote jobs az",
-      "normalized": "remote jobs az",
-      "locale": "en",
-      "geo": "US",
-      "intent": "jobs",
-      "suggestions": [
-        "remote jobs",
-        "remote jobs no experience",
-        "remote jobs entry level",
-        "remote customer service jobs",
-        "remote data entry jobs",
-        "remote software engineer jobs",
-        "remote data analyst jobs",
-        "remote marketing jobs"
-      ],
-      "searchScore": 24,
-      "suggestionCount": 16,
-      "sourceQueryCount": 2,
-      "jobMatches": 77,
-      "trendScore": 0,
-      "demandScore": 44,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data entry jobs",
@@ -236,36 +186,35 @@
       "searchScore": 19,
       "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 168,
+      "jobMatches": 172,
       "trendScore": 0,
       "demandScore": 44,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote data entry jobs arizona",
-      "normalized": "remote data entry jobs arizona",
+      "keyword": "work from home jobs",
+      "normalized": "work from home jobs",
       "locale": "en",
       "geo": "US",
-      "intent": "data",
+      "intent": "jobs",
       "suggestions": [
-        "remote data entry jobs",
-        "remote data analyst jobs"
+        "work from home jobs"
       ],
-      "searchScore": 17,
+      "searchScore": 16,
       "suggestionCount": 4,
-      "sourceQueryCount": 3,
-      "jobMatches": 168,
+      "sourceQueryCount": 4,
+      "jobMatches": 300,
       "trendScore": 0,
-      "demandScore": 43,
+      "demandScore": 44,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data analyst jobs",
@@ -280,14 +229,35 @@
       "searchScore": 16,
       "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 172,
+      "jobMatches": 176,
       "trendScore": 0,
       "demandScore": 43,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote customer service jobs",
+      "normalized": "remote customer service jobs",
+      "locale": "en",
+      "geo": "US",
+      "intent": "support",
+      "suggestions": [
+        "remote customer service jobs"
+      ],
+      "searchScore": 14,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 267,
+      "trendScore": 0,
+      "demandScore": 41,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote software engineer jobs",
@@ -301,14 +271,14 @@
       "searchScore": 14,
       "suggestionCount": 3,
       "sourceQueryCount": 3,
-      "jobMatches": 233,
+      "jobMatches": 238,
       "trendScore": 0,
       "demandScore": 41,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data entry jobs no experience",
@@ -323,18 +293,18 @@
       "searchScore": 13,
       "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 168,
+      "jobMatches": 172,
       "trendScore": 0,
       "demandScore": 41,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote data entry jobs phoenix",
-      "normalized": "remote data entry jobs phoenix",
+      "keyword": "remote data entry jobs portland",
+      "normalized": "remote data entry jobs portland",
       "locale": "en",
       "geo": "US",
       "intent": "data",
@@ -345,35 +315,14 @@
       "searchScore": 12,
       "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 169,
+      "jobMatches": 172,
       "trendScore": 0,
       "demandScore": 41,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "part time remote jobs",
-      "normalized": "part time remote jobs",
-      "locale": "en",
-      "geo": "US",
-      "intent": "part-time",
-      "suggestions": [
-        "part time remote jobs"
-      ],
-      "searchScore": 12,
-      "suggestionCount": 3,
-      "sourceQueryCount": 3,
-      "jobMatches": 300,
-      "trendScore": 0,
-      "demandScore": 40,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data entry jobs part time",
@@ -388,14 +337,77 @@
       "searchScore": 10,
       "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 168,
+      "jobMatches": 172,
       "trendScore": 0,
       "demandScore": 40,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "part time remote jobs",
+      "normalized": "part time remote jobs",
+      "locale": "en",
+      "geo": "US",
+      "intent": "part-time",
+      "suggestions": [
+        "part time remote jobs"
+      ],
+      "searchScore": 11,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 300,
+      "trendScore": 0,
+      "demandScore": 39,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "work from home jobs richland wa",
+      "normalized": "work from home jobs richland wa",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "work from home jobs"
+      ],
+      "searchScore": 11,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 233,
+      "trendScore": 0,
+      "demandScore": 39,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "work from home jobs near me",
+      "normalized": "work from home jobs near me",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "work from home jobs"
+      ],
+      "searchScore": 9,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 300,
+      "trendScore": 0,
+      "demandScore": 38,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote software engineer jobs entry level",
@@ -409,14 +421,56 @@
       "searchScore": 9,
       "suggestionCount": 3,
       "sourceQueryCount": 3,
-      "jobMatches": 233,
+      "jobMatches": 238,
       "trendScore": 0,
       "demandScore": 38,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote customer service jobs part time",
+      "normalized": "remote customer service jobs part time",
+      "locale": "en",
+      "geo": "US",
+      "intent": "part-time",
+      "suggestions": [
+        "remote customer service jobs"
+      ],
+      "searchScore": 8,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 267,
+      "trendScore": 0,
+      "demandScore": 37,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "work from home jobs pasco wa",
+      "normalized": "work from home jobs pasco wa",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "work from home jobs"
+      ],
+      "searchScore": 8,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 233,
+      "trendScore": 0,
+      "demandScore": 37,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote customer service jobs near me",
@@ -427,17 +481,17 @@
       "suggestions": [
         "remote customer service jobs"
       ],
-      "searchScore": 8,
+      "searchScore": 7,
       "suggestionCount": 3,
       "sourceQueryCount": 3,
-      "jobMatches": 258,
+      "jobMatches": 267,
       "trendScore": 0,
       "demandScore": 37,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data entry jobs near me",
@@ -452,21 +506,21 @@
       "searchScore": 6,
       "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 168,
+      "jobMatches": 172,
       "trendScore": 0,
       "demandScore": 37,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "work from home jobs near me",
-      "normalized": "work from home jobs near me",
+      "keyword": "work from home jobs no experience",
+      "normalized": "work from home jobs no experience",
       "locale": "en",
       "geo": "US",
-      "intent": "jobs",
+      "intent": "entry",
       "suggestions": [
         "work from home jobs"
       ],
@@ -480,28 +534,49 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote customer service jobs part time",
-      "normalized": "remote customer service jobs part time",
+      "keyword": "remote customer service jobs work from home",
+      "normalized": "remote customer service jobs work from home",
       "locale": "en",
       "geo": "US",
-      "intent": "part-time",
+      "intent": "support",
       "suggestions": [
         "remote customer service jobs"
       ],
       "searchScore": 5,
       "suggestionCount": 3,
       "sourceQueryCount": 3,
-      "jobMatches": 258,
+      "jobMatches": 267,
       "trendScore": 0,
       "demandScore": 36,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote customer service jobs washington state",
+      "normalized": "remote customer service jobs washington state",
+      "locale": "en",
+      "geo": "US",
+      "intent": "support",
+      "suggestions": [
+        "remote customer service jobs"
+      ],
+      "searchScore": 13,
+      "suggestionCount": 3,
+      "sourceQueryCount": 3,
+      "jobMatches": 68,
+      "trendScore": 0,
+      "demandScore": 35,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs uk",
@@ -524,28 +599,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote customer service jobs no experience",
-      "normalized": "remote customer service jobs no experience",
-      "locale": "en",
-      "geo": "US",
-      "intent": "entry",
-      "suggestions": [
-        "remote customer service jobs"
-      ],
-      "searchScore": 3,
-      "suggestionCount": 3,
-      "sourceQueryCount": 3,
-      "jobMatches": 258,
-      "trendScore": 0,
-      "demandScore": 35,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote customer service jobs hiring immediately",
@@ -556,101 +610,59 @@
       "suggestions": [
         "remote customer service jobs"
       ],
-      "searchScore": 9,
+      "searchScore": 11,
       "suggestionCount": 3,
       "sourceQueryCount": 3,
-      "jobMatches": 73,
+      "jobMatches": 77,
       "trendScore": 0,
-      "demandScore": 33,
+      "demandScore": 35,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "work from home jobs mesa az",
-      "normalized": "work from home jobs mesa az",
+      "keyword": "work from home",
+      "normalized": "work from home",
       "locale": "en",
       "geo": "US",
       "intent": "jobs",
       "suggestions": [
         "work from home jobs"
       ],
-      "searchScore": 8,
-      "suggestionCount": 3,
-      "sourceQueryCount": 3,
-      "jobMatches": 77,
-      "trendScore": 0,
-      "demandScore": 33,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "work from home jobs az no experience",
-      "normalized": "work from home jobs az no experience",
-      "locale": "en",
-      "geo": "US",
-      "intent": "entry",
-      "suggestions": [
-        "work from home jobs"
-      ],
-      "searchScore": 7,
-      "suggestionCount": 3,
-      "sourceQueryCount": 3,
-      "jobMatches": 77,
-      "trendScore": 0,
-      "demandScore": 33,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote customer service jobs arizona",
-      "normalized": "remote customer service jobs arizona",
-      "locale": "en",
-      "geo": "US",
-      "intent": "support",
-      "suggestions": [
-        "remote customer service jobs"
-      ],
-      "searchScore": 13,
-      "suggestionCount": 3,
-      "sourceQueryCount": 3,
-      "jobMatches": 50,
+      "searchScore": 9,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 300,
       "trendScore": 0,
       "demandScore": 32,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote customer service jobs phoenix",
-      "normalized": "remote customer service jobs phoenix",
+      "keyword": "online jobs",
+      "normalized": "online jobs",
       "locale": "en",
       "geo": "US",
-      "intent": "support",
+      "intent": "jobs",
       "suggestions": [
-        "remote customer service jobs"
+        "online jobs"
       ],
-      "searchScore": 12,
-      "suggestionCount": 3,
-      "sourceQueryCount": 3,
-      "jobMatches": 51,
+      "searchScore": 9,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 300,
       "trendScore": 0,
       "demandScore": 32,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs entry level",
@@ -671,7 +683,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs entry level no experience",
@@ -692,7 +704,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "emploi à distance",
@@ -713,7 +725,28 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "part time jobs grandview wa",
+      "normalized": "part time jobs grandview wa",
+      "locale": "en",
+      "geo": "US",
+      "intent": "part-time",
+      "suggestions": [
+        "part time remote jobs"
+      ],
+      "searchScore": 9,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 233,
+      "trendScore": 0,
+      "demandScore": 32,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data analyst jobs entry level",
@@ -727,14 +760,35 @@
       "searchScore": 9,
       "suggestionCount": 2,
       "sourceQueryCount": 2,
-      "jobMatches": 172,
+      "jobMatches": 176,
       "trendScore": 0,
       "demandScore": 32,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "part time remote jobs near me",
+      "normalized": "part time remote jobs near me",
+      "locale": "en",
+      "geo": "US",
+      "intent": "part-time",
+      "suggestions": [
+        "part time remote jobs"
+      ],
+      "searchScore": 8,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 300,
+      "trendScore": 0,
+      "demandScore": 31,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs europe",
@@ -756,28 +810,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote jobs no experience work from home",
-      "normalized": "remote jobs no experience work from home",
-      "locale": "en",
-      "geo": "US",
-      "intent": "entry",
-      "suggestions": [
-        "remote jobs no experience"
-      ],
-      "searchScore": 7,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 300,
-      "trendScore": 0,
-      "demandScore": 31,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "part time jobs near me",
@@ -798,7 +831,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs worldwide",
@@ -820,41 +853,44 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "work from home jobs surprise az",
-      "normalized": "work from home jobs surprise az",
+      "keyword": "remote data entry jobs washington state",
+      "normalized": "remote data entry jobs washington state",
       "locale": "en",
       "geo": "US",
-      "intent": "jobs",
+      "intent": "data",
       "suggestions": [
-        "work from home jobs"
+        "remote data entry jobs",
+        "remote data analyst jobs"
       ],
-      "searchScore": 3,
-      "suggestionCount": 3,
+      "searchScore": 17,
+      "suggestionCount": 4,
       "sourceQueryCount": 3,
-      "jobMatches": 78,
+      "jobMatches": 12,
       "trendScore": 0,
-      "demandScore": 31,
+      "demandScore": 30,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "work from home",
-      "normalized": "work from home",
-      "locale": "en",
-      "geo": "US",
+      "keyword": "emploi",
+      "normalized": "emploi",
+      "locale": "fr",
+      "geo": "FR",
       "intent": "jobs",
       "suggestions": [
-        "work from home jobs"
+        "emploi télétravail",
+        "emploi en ligne",
+        "emploi à distance"
       ],
-      "searchScore": 6,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
+      "searchScore": 13,
+      "suggestionCount": 3,
+      "sourceQueryCount": 1,
       "jobMatches": 300,
       "trendScore": 0,
       "demandScore": 30,
@@ -862,28 +898,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "online jobs",
-      "normalized": "online jobs",
-      "locale": "en",
-      "geo": "US",
-      "intent": "jobs",
-      "suggestions": [
-        "online jobs"
-      ],
-      "searchScore": 6,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 300,
-      "trendScore": 0,
-      "demandScore": 30,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote jobs entry level part time",
@@ -904,16 +919,16 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "part time jobs",
-      "normalized": "part time jobs",
+      "keyword": "remote jobs entry level near me",
+      "normalized": "remote jobs entry level near me",
       "locale": "en",
       "geo": "US",
-      "intent": "part-time",
+      "intent": "jobs",
       "suggestions": [
-        "part time remote jobs"
+        "remote jobs entry level"
       ],
       "searchScore": 6,
       "suggestionCount": 2,
@@ -925,28 +940,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "part time remote jobs near me",
-      "normalized": "part time remote jobs near me",
-      "locale": "en",
-      "geo": "US",
-      "intent": "part-time",
-      "suggestions": [
-        "part time remote jobs"
-      ],
-      "searchScore": 6,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 300,
-      "trendScore": 0,
-      "demandScore": 30,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data analyst jobs part time",
@@ -960,23 +954,23 @@
       "searchScore": 6,
       "suggestionCount": 2,
       "sourceQueryCount": 2,
-      "jobMatches": 172,
+      "jobMatches": 176,
       "trendScore": 0,
       "demandScore": 30,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote jobs entry level near me",
-      "normalized": "remote jobs entry level near me",
+      "keyword": "remote jobs no experience work from home",
+      "normalized": "remote jobs no experience work from home",
       "locale": "en",
       "geo": "US",
-      "intent": "jobs",
+      "intent": "entry",
       "suggestions": [
-        "remote jobs entry level"
+        "remote jobs no experience"
       ],
       "searchScore": 5,
       "suggestionCount": 2,
@@ -988,7 +982,28 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "part time jobs",
+      "normalized": "part time jobs",
+      "locale": "en",
+      "geo": "US",
+      "intent": "part-time",
+      "suggestions": [
+        "part time remote jobs"
+      ],
+      "searchScore": 5,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 300,
+      "trendScore": 0,
+      "demandScore": 30,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data analyst jobs near me",
@@ -1002,6 +1017,27 @@
       "searchScore": 5,
       "suggestionCount": 2,
       "sourceQueryCount": 2,
+      "jobMatches": 176,
+      "trendScore": 0,
+      "demandScore": 30,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote jobs entry level data entry",
+      "normalized": "remote jobs entry level data entry",
+      "locale": "en",
+      "geo": "US",
+      "intent": "data",
+      "suggestions": [
+        "remote jobs entry level"
+      ],
+      "searchScore": 5,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
       "jobMatches": 172,
       "trendScore": 0,
       "demandScore": 30,
@@ -1009,30 +1045,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "emploi",
-      "normalized": "emploi",
-      "locale": "fr",
-      "geo": "FR",
-      "intent": "jobs",
-      "suggestions": [
-        "emploi télétravail",
-        "emploi en ligne",
-        "emploi à distance"
-      ],
-      "searchScore": 10,
-      "suggestionCount": 3,
-      "sourceQueryCount": 1,
-      "jobMatches": 300,
-      "trendScore": 0,
-      "demandScore": 29,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "العمل عن بعد",
@@ -1053,7 +1066,28 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote jobs entry level customer service",
+      "normalized": "remote jobs entry level customer service",
+      "locale": "en",
+      "geo": "US",
+      "intent": "support",
+      "suggestions": [
+        "remote jobs entry level"
+      ],
+      "searchScore": 4,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 267,
+      "trendScore": 0,
+      "demandScore": 29,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "remote data analyst jobs no experience",
@@ -1067,56 +1101,14 @@
       "searchScore": 4,
       "suggestionCount": 2,
       "sourceQueryCount": 2,
-      "jobMatches": 172,
+      "jobMatches": 176,
       "trendScore": 0,
       "demandScore": 29,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote jobs entry level data entry",
-      "normalized": "remote jobs entry level data entry",
-      "locale": "en",
-      "geo": "US",
-      "intent": "data",
-      "suggestions": [
-        "remote jobs entry level"
-      ],
-      "searchScore": 4,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 168,
-      "trendScore": 0,
-      "demandScore": 29,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote customer service jobs in phoenix az",
-      "normalized": "remote customer service jobs in phoenix az",
-      "locale": "en",
-      "geo": "US",
-      "intent": "support",
-      "suggestions": [
-        "remote customer service jobs"
-      ],
-      "searchScore": 4,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 117,
-      "trendScore": 0,
-      "demandScore": 29,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "work from home part time jobs",
@@ -1137,28 +1129,7 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote jobs entry level customer service",
-      "normalized": "remote jobs entry level customer service",
-      "locale": "en",
-      "geo": "US",
-      "intent": "support",
-      "suggestions": [
-        "remote jobs entry level"
-      ],
-      "searchScore": 3,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 258,
-      "trendScore": 0,
-      "demandScore": 29,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "وظائف اونلاين",
@@ -1182,49 +1153,97 @@
       "demandSignals": [
         "google_autocomplete_ranked"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "work from home jobs phoenix",
-      "normalized": "work from home jobs phoenix",
-      "locale": "en",
-      "geo": "US",
+      "keyword": "emploi territorial.fr",
+      "normalized": "emploi territorial fr",
+      "locale": "fr",
+      "geo": "FR",
       "intent": "jobs",
       "suggestions": [
-        "work from home jobs"
+        "emploi télétravail",
+        "emploi en ligne",
+        "emploi à distance"
       ],
-      "searchScore": 15,
-      "suggestionCount": 4,
-      "sourceQueryCount": 4,
-      "jobMatches": 1,
+      "searchScore": 9,
+      "suggestionCount": 3,
+      "sourceQueryCount": 1,
+      "jobMatches": 240,
       "trendScore": 0,
       "demandScore": 28,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "work from home jobs tempe",
-      "normalized": "work from home jobs tempe",
+      "keyword": "remote marketing jobs",
+      "normalized": "remote marketing jobs",
       "locale": "en",
       "geo": "US",
-      "intent": "jobs",
+      "intent": "marketing",
       "suggestions": [
-        "work from home jobs"
+        "remote marketing jobs"
       ],
-      "searchScore": 14,
-      "suggestionCount": 4,
-      "sourceQueryCount": 4,
-      "jobMatches": 1,
+      "searchScore": 9,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 77,
       "trendScore": 0,
       "demandScore": 28,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote marketing jobs entry level",
+      "normalized": "remote marketing jobs entry level",
+      "locale": "en",
+      "geo": "US",
+      "intent": "marketing",
+      "suggestions": [
+        "remote marketing jobs"
+      ],
+      "searchScore": 9,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
+      "jobMatches": 77,
+      "trendScore": 0,
+      "demandScore": 28,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote jobs pasco wa",
+      "normalized": "remote jobs pasco wa",
+      "locale": "en",
+      "geo": "US",
+      "intent": "jobs",
+      "suggestions": [
+        "remote jobs",
+        "remote jobs no experience",
+        "remote jobs entry level",
+        "remote jobs for students",
+        "remote jobs worldwide"
+      ],
+      "searchScore": 6,
+      "suggestionCount": 5,
+      "sourceQueryCount": 1,
+      "jobMatches": 233,
+      "trendScore": 0,
+      "demandScore": 28,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
       "keyword": "وظائف عن بعد في الجزائر",
@@ -1245,24 +1264,43 @@
       "demandSignals": [
         "google_autocomplete_ranked"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote jobs phoenix az",
-      "normalized": "remote jobs phoenix az",
-      "locale": "en",
-      "geo": "US",
+      "keyword": "emploi du temps",
+      "normalized": "emploi du temps",
+      "locale": "fr",
+      "geo": "FR",
       "intent": "jobs",
       "suggestions": [
-        "remote jobs",
-        "remote jobs no experience",
-        "remote jobs entry level",
-        "remote jobs for students",
-        "remote jobs worldwide"
+        "emploi télétravail",
+        "emploi en ligne",
+        "emploi à distance"
       ],
-      "searchScore": 11,
-      "suggestionCount": 5,
+      "searchScore": 8,
+      "suggestionCount": 3,
       "sourceQueryCount": 1,
+      "jobMatches": 251,
+      "trendScore": 0,
+      "demandScore": 27,
+      "demandSignals": [
+        "google_autocomplete_ranked",
+        "ezyjobs_job_supply"
+      ],
+      "capturedAt": "2026-12-26T10:59:07.959Z"
+    },
+    {
+      "keyword": "remote marketing jobs near me",
+      "normalized": "remote marketing jobs near me",
+      "locale": "en",
+      "geo": "US",
+      "intent": "marketing",
+      "suggestions": [
+        "remote marketing jobs"
+      ],
+      "searchScore": 7,
+      "suggestionCount": 2,
+      "sourceQueryCount": 2,
       "jobMatches": 77,
       "trendScore": 0,
       "demandScore": 27,
@@ -1270,70 +1308,28 @@
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     },
     {
-      "keyword": "remote marketing jobs",
-      "normalized": "remote marketing jobs",
+      "keyword": "remote software engineer jobs usa",
+      "normalized": "remote software engineer jobs usa",
       "locale": "en",
       "geo": "US",
-      "intent": "marketing",
+      "intent": "development",
       "suggestions": [
-        "remote marketing jobs"
+        "remote software engineer jobs"
       ],
-      "searchScore": 9,
+      "searchScore": 3,
       "suggestionCount": 2,
       "sourceQueryCount": 2,
-      "jobMatches": 74,
+      "jobMatches": 92,
       "trendScore": 0,
       "demandScore": 27,
       "demandSignals": [
         "google_autocomplete_ranked",
         "ezyjobs_job_supply"
       ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote marketing jobs arizona",
-      "normalized": "remote marketing jobs arizona",
-      "locale": "en",
-      "geo": "US",
-      "intent": "marketing",
-      "suggestions": [
-        "remote marketing jobs"
-      ],
-      "searchScore": 9,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 74,
-      "trendScore": 0,
-      "demandScore": 27,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
-    },
-    {
-      "keyword": "remote marketing jobs entry level",
-      "normalized": "remote marketing jobs entry level",
-      "locale": "en",
-      "geo": "US",
-      "intent": "marketing",
-      "suggestions": [
-        "remote marketing jobs"
-      ],
-      "searchScore": 8,
-      "suggestionCount": 2,
-      "sourceQueryCount": 2,
-      "jobMatches": 74,
-      "trendScore": 0,
-      "demandScore": 27,
-      "demandSignals": [
-        "google_autocomplete_ranked",
-        "ezyjobs_job_supply"
-      ],
-      "capturedAt": "2026-12-25T11:32:03.657Z"
+      "capturedAt": "2026-12-26T10:59:07.959Z"
     }
   ],
   "inDemandRoles": [
@@ -1374,16 +1370,22 @@
       "directCount": 2
     },
     {
-      "title": "Senior Software Engineer, Database Reliability",
+      "title": "Strategic Pursuits Account Executive, DACH",
       "count": 2,
       "remoteCount": 2,
       "directCount": 1
     },
     {
-      "title": "Data Engineer",
+      "title": "New Business Account Executive - DACH",
       "count": 2,
       "remoteCount": 2,
       "directCount": 1
+    },
+    {
+      "title": "Sr Data Platform Engineer",
+      "count": 2,
+      "remoteCount": 2,
+      "directCount": 0
     },
     {
       "title": "Head of Strategic Buying Programs",
@@ -1428,13 +1430,7 @@
       "directCount": 1
     },
     {
-      "title": "New Business Account Executive - DACH",
-      "count": 1,
-      "remoteCount": 1,
-      "directCount": 1
-    },
-    {
-      "title": "Strategic Pursuits Account Executive, DACH",
+      "title": "Senior Software Engineer, Database Reliability ",
       "count": 1,
       "remoteCount": 1,
       "directCount": 1
